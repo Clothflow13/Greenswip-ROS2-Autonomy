@@ -1,0 +1,42 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: odom
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Show Axes: true
+      Show Names: true
+      Marker Scale: 0.55
+    - Class: rviz_default_plugins/Odometry
+      Name: Filtered
+      Enabled: true
+      Keep: 90
+      Position Tolerance: 0.14
+      Angle Tolerance: 0.10
+      Covariance:
+        Value: false
+        Position:
+          Value: false
+        Orientation:
+          Value: false
+      Shape:
+        Value: Arrow
+        Shaft Length: 0.20
+        Shaft Radius: 0.018
+        Head Length: 0.09
+        Head Radius: 0.045
+      Topic:
+        Value: /odometry/filtered
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 85
+      X: 0
+      Y: 2
